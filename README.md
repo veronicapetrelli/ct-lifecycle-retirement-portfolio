@@ -3,7 +3,7 @@
 Course project for **2270 Financial Modeling (Nova SBE)**. Moodle group: **CT**.
 Members: Elena Gobbo, Luca Bortolato, Luca Cortellese, Nicholas Simonetta, Veronica Irma Petrelli.
 
-* **Live app:** [STREAMLIT APP URL]
+* **Live app:** https://ct-lifecycle-portfolio.streamlit.app
 * **Notebook (reproduces every number in the prospectus):** [`notebook/Lifecycle_Portfolio_Backtest.ipynb`](notebook/Lifecycle_Portfolio_Backtest.ipynb)
 
 ## What the strategy does
