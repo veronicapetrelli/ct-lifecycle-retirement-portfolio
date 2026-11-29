@@ -1,7 +1,7 @@
 # Stepped Lifecycle Retirement Portfolio
 
 Course project for **2270 Financial Modeling (Nova SBE)**. Moodle group: **CT**.
-Members: Luca Cortellese, Veronica Irma Petrelli, Elena Gobbo, Luca Bortolato, Nicholas Simonetta.
+Members: Elena Gobbo, Luca Bortolato, Luca Cortellese, Nicholas Simonetta, Veronica Irma Petrelli.
 
 * **Live app:** [STREAMLIT APP URL]
 * **Notebook (reproduces every number in the prospectus):** [`notebook/Lifecycle_Portfolio_Backtest.ipynb`](notebook/Lifecycle_Portfolio_Backtest.ipynb)
@@ -78,7 +78,7 @@ Open `notebook/Lifecycle_Portfolio_Backtest.ipynb` in Google Colab and choose *R
 * Simple returns from adjusted closes (`auto_adjust=True`, distributions reinvested), last close of each month, labelled at month-end.
 * Annualized average return = 12 x mean; CAGR; volatility = sqrt(12) x std (sample); Sharpe = sqrt(12) x mean(Rp - Rf) / std(Rp - Rf).
 * CAPM alpha and beta: OLS of Rp - Rf on Rm - Rf (^SP500TR); alpha x 12, beta not annualized, t-stat of the monthly intercept. The same regression on the target-date fund gives the alpha vs the fund.
-* Information ratio = sqrt(12) x mean(Rp - Rb) / std(Rp - Rb), vs the target-date fund.
+* Information ratio = sqrt(12) x mean(Rp - Rb) / std(Rp - Rb), vs the target-date fund; t-statistic of the mean active return = mean(Rp - Rb) / (std(Rp - Rb) / sqrt(n)) = IR x sqrt(years).
 * 36-month rolling beta on excess returns; drawdown = wealth / running max - 1, with wealth = 1 on 30 June 2006.
 
 ## AI disclosure

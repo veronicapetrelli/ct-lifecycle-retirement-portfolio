@@ -367,6 +367,7 @@ def performance_metrics(rp, rf, rm, rb=None):
                   "t-stat alpha vs target-date fund": tdf["t_alpha"],
                   "Beta vs target-date fund": tdf["beta"],
                   "Information ratio vs target-date fund": np.sqrt(12) * active.mean() / active.std(ddof=1),
+                  "t-stat active return vs target-date fund": active.mean() / (active.std(ddof=1) / np.sqrt(len(active))),
                   "Tracking error vs target-date fund": np.sqrt(12) * active.std(ddof=1)})
     return m
 

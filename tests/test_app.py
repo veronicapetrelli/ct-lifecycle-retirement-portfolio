@@ -132,11 +132,11 @@ def test_metric_table_shows_every_measure(app, panel):
     case = S.run_case(panel, 45, cost_bps=5.0)
     table = next(b for b in html_bodies(app) if 'class="mt"' in b)
     rows = re.findall(r"<tr><td>.*?</td><td class=\"port\">(.*?)</td><td>(.*?)</td><td>(.*?)</td>", table)
-    assert len(rows) == len(case["metrics"].index) == 15
+    assert len(rows) == len(case["metrics"].index) == 16
     shown = {v for r in rows for v in r}
     m = case["metrics"]
     for key in ["Sharpe ratio", "Beta vs S&P 500 TR", "Information ratio vs target-date fund",
-                "t-stat alpha vs S&P 500 TR", "Beta vs target-date fund"]:
+                "t-stat alpha vs S&P 500 TR", "Beta vs target-date fund", "t-stat active return vs target-date fund"]:
         assert f"{m.loc[key, 'Portfolio']:.2f}" in shown
     for key in ["Annualized average return", "Alpha vs S&P 500 TR (ann.)", "Alpha vs target-date fund (ann.)",
                 "Tracking error vs target-date fund"]:

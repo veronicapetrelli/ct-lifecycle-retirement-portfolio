@@ -21,7 +21,7 @@ APP_DIR = os.path.dirname(os.path.abspath(__file__))
 SNAPSHOT_DIR = os.path.join(APP_DIR, "data")
 REPO_URL = "[GITHUB REPOSITORY URL]"
 GROUP = "CT"
-MEMBERS = ["Luca Cortellese", "Veronica Irma Petrelli", "Elena Gobbo", "Luca Bortolato", "Nicholas Simonetta"]
+MEMBERS = ["Elena Gobbo", "Luca Bortolato", "Luca Cortellese", "Nicholas Simonetta", "Veronica Irma Petrelli"]
 OFFICIAL_SERIES = S.ASSETS + [S.TDF_BY_START_AGE[25], S.TDF_BY_START_AGE[45], S.MARKET_TICKER, "RF"]
 START_USD = S.INITIAL_INVESTMENT_USD
 
@@ -820,6 +820,9 @@ METRIC_GROUPS = [
          "return difference vs the fund × √12: how closely the portfolio follows it."),
         ("Information ratio vs target-date fund", "Information ratio vs fund", "num", "Average return difference "
          "vs the fund divided by the tracking error, annualized. Positive = beat the fund on average."),
+        ("t-stat active return vs target-date fund", "t-statistic of that information ratio", "num",
+         "Whether the average return difference vs the fund is statistically different from zero "
+         "(= information ratio × √years). Roughly, |t| below 2: it is not."),
     ]),
     ("Sample", [
         ("Months", "Number of monthly returns", "int", "Observations used for every measure above."),
@@ -900,6 +903,8 @@ with t_method:
                                        "(survivorship)."),
         ("Currency", "EFA and EEM carry unhedged foreign-currency risk for a USD investor."),
         ("Costs", "Only trading costs are modelled; ETF fees are already in their prices."),
+        ("A benchmark that changed", "Vanguard raised the funds' foreign shares in 2010 and 2015 and added "
+                                     "international bonds in 2013; our rule stayed fixed."),
     ]
     st.html('<div class="mgrid lgrid">' + "".join(
         f'<div class="mcard lcard"><div class="mtitle">{t}</div><div class="ltext">{d}</div></div>'
