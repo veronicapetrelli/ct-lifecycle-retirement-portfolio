@@ -19,7 +19,7 @@ import strategy as S
 
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
 SNAPSHOT_DIR = os.path.join(APP_DIR, "data")
-REPO_URL = "[GITHUB REPOSITORY URL]"
+REPO_URL = "https://github.com/veronicapetrelli/ct-lifecycle-retirement-portfolio"
 GROUP = "CT"
 MEMBERS = ["Elena Gobbo", "Luca Bortolato", "Luca Cortellese", "Nicholas Simonetta", "Veronica Irma Petrelli"]
 OFFICIAL_SERIES = S.ASSETS + [S.TDF_BY_START_AGE[25], S.TDF_BY_START_AGE[45], S.MARKET_TICKER, "RF"]

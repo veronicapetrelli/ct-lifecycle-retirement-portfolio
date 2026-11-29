@@ -44,8 +44,8 @@ Data are downloaded live (Yahoo Finance and FRED) and cached for 12 hours. If th
 ## Run locally
 
 ```bash
-git clone [GITHUB REPOSITORY URL]
-cd <repository folder>
+git clone https://github.com/veronicapetrelli/ct-lifecycle-retirement-portfolio.git
+cd ct-lifecycle-retirement-portfolio
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 streamlit run app.py
