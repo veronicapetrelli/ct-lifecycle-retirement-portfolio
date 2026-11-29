@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+results_bundle/
+results_bundle.zip
+.venv/
+*.pyc
+.virtual_documents/
+.DS_Store
+.ipynb_checkpoints/
