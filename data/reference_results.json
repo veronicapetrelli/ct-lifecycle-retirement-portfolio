@@ -1,0 +1,1266 @@
+{
+ "group": "CT",
+ "members": [
+  "Luca Cortellese",
+  "Veronica Irma Petrelli",
+  "Elena Gobbo",
+  "Luca Bortolato",
+  "Nicholas Simonetta"
+ ],
+ "app_url": "[STREAMLIT APP URL]",
+ "repo_url": "[GITHUB REPOSITORY URL]",
+ "data": {
+  "n_months": 244,
+  "first_return_month": "2006-07-31",
+  "last_return_month": "2026-10-31",
+  "audit": {
+   "VTI": {
+    "first month": "2006-06-30",
+    "last month": "2026-10-31",
+    "months": "245",
+    "gaps inside range": "0",
+    "first daily obs": "2006-06-01",
+    "last daily obs": "2026-10-30"
+   },
+   "EFA": {
+    "first month": "2006-06-30",
+    "last month": "2026-10-31",
+    "months": "245",
+    "gaps inside range": "0",
+    "first daily obs": "2006-06-01",
+    "last daily obs": "2026-10-30"
+   },
+   "EEM": {
+    "first month": "2006-06-30",
+    "last month": "2026-10-31",
+    "months": "245",
+    "gaps inside range": "0",
+    "first daily obs": "2006-06-01",
+    "last daily obs": "2026-10-30"
+   },
+   "VNQ": {
+    "first month": "2006-06-30",
+    "last month": "2026-10-31",
+    "months": "245",
+    "gaps inside range": "0",
+    "first daily obs": "2006-06-01",
+    "last daily obs": "2026-10-30"
+   },
+   "AGG": {
+    "first month": "2006-06-30",
+    "last month": "2026-10-31",
+    "months": "245",
+    "gaps inside range": "0",
+    "first daily obs": "2006-06-01",
+    "last daily obs": "2026-10-30"
+   },
+   "TIP": {
+    "first month": "2006-06-30",
+    "last month": "2026-10-31",
+    "months": "245",
+    "gaps inside range": "0",
+    "first daily obs": "2006-06-01",
+    "last daily obs": "2026-10-30"
+   },
+   "GLD": {
+    "first month": "2006-06-30",
+    "last month": "2026-10-31",
+    "months": "245",
+    "gaps inside range": "0",
+    "first daily obs": "2006-06-01",
+    "last daily obs": "2026-10-30"
+   },
+   "VTIVX": {
+    "first month": "2006-06-30",
+    "last month": "2026-10-31",
+    "months": "245",
+    "gaps inside range": "0",
+    "first daily obs": "2006-06-01",
+    "last daily obs": "2026-10-30"
+   },
+   "VFORX": {
+    "first month": "2006-06-30",
+    "last month": "2026-10-31",
+    "months": "245",
+    "gaps inside range": "0",
+    "first daily obs": "2006-06-07",
+    "last daily obs": "2026-10-30"
+   },
+   "VTTHX": {
+    "first month": "2006-06-30",
+    "last month": "2026-10-31",
+    "months": "245",
+    "gaps inside range": "0",
+    "first daily obs": "2006-06-01",
+    "last daily obs": "2026-10-30"
+   },
+   "VTHRX": {
+    "first month": "2006-06-30",
+    "last month": "2026-10-31",
+    "months": "245",
+    "gaps inside range": "0",
+    "first daily obs": "2006-06-07",
+    "last daily obs": "2026-10-30"
+   },
+   "VTTVX": {
+    "first month": "2006-06-30",
+    "last month": "2026-10-31",
+    "months": "245",
+    "gaps inside range": "0",
+    "first daily obs": "2006-06-01",
+    "last daily obs": "2026-10-30"
+   },
+   "^SP500TR": {
+    "first month": "2006-06-30",
+    "last month": "2026-10-31",
+    "months": "245",
+    "gaps inside range": "0",
+    "first daily obs": "2006-06-01",
+    "last daily obs": "2026-10-30"
+   },
+   "TB3MS": {
+    "first month": "2006-06-30",
+    "last month": "2026-10-31",
+    "months": "245",
+    "gaps inside range": "0",
+    "first daily obs": null,
+    "last daily obs": null
+   }
+  },
+  "rf_mean_annual": 0.016529918032786882,
+  "downloaded_utc": "2026-11-28 16:34 UTC"
+ },
+ "glide_table": {
+  "25": {
+   "Growth share of 95%": 0.95,
+   "VTI": 0.496375,
+   "EFA": 0.279775,
+   "EEM": 0.09025,
+   "VNQ": 0.0361,
+   "AGG": 0.035625,
+   "TIP": 0.011875,
+   "GLD": 0.05,
+   "Equity (VTI+EFA+EEM+VNQ)": 0.9025
+  },
+  "30": {
+   "Growth share of 95%": 0.9,
+   "VTI": 0.47025,
+   "EFA": 0.26505,
+   "EEM": 0.0855,
+   "VNQ": 0.0342,
+   "AGG": 0.07125,
+   "TIP": 0.02375,
+   "GLD": 0.05,
+   "Equity (VTI+EFA+EEM+VNQ)": 0.855
+  },
+  "35": {
+   "Growth share of 95%": 0.85,
+   "VTI": 0.444125,
+   "EFA": 0.250325,
+   "EEM": 0.08075,
+   "VNQ": 0.0323,
+   "AGG": 0.106875,
+   "TIP": 0.035625,
+   "GLD": 0.05,
+   "Equity (VTI+EFA+EEM+VNQ)": 0.8075
+  },
+  "40": {
+   "Growth share of 95%": 0.75,
+   "VTI": 0.391875,
+   "EFA": 0.220875,
+   "EEM": 0.07125,
+   "VNQ": 0.0285,
+   "AGG": 0.178125,
+   "TIP": 0.059375,
+   "GLD": 0.05,
+   "Equity (VTI+EFA+EEM+VNQ)": 0.7125
+  },
+  "45": {
+   "Growth share of 95%": 0.65,
+   "VTI": 0.339625,
+   "EFA": 0.191425,
+   "EEM": 0.06175,
+   "VNQ": 0.0247,
+   "AGG": 0.249375,
+   "TIP": 0.083125,
+   "GLD": 0.05,
+   "Equity (VTI+EFA+EEM+VNQ)": 0.6175
+  },
+  "50": {
+   "Growth share of 95%": 0.55,
+   "VTI": 0.287375,
+   "EFA": 0.161975,
+   "EEM": 0.05225,
+   "VNQ": 0.0209,
+   "AGG": 0.320625,
+   "TIP": 0.106875,
+   "GLD": 0.05,
+   "Equity (VTI+EFA+EEM+VNQ)": 0.5225
+  },
+  "55": {
+   "Growth share of 95%": 0.45,
+   "VTI": 0.235125,
+   "EFA": 0.132525,
+   "EEM": 0.04275,
+   "VNQ": 0.0171,
+   "AGG": 0.391875,
+   "TIP": 0.130625,
+   "GLD": 0.05,
+   "Equity (VTI+EFA+EEM+VNQ)": 0.4275
+  },
+  "60": {
+   "Growth share of 95%": 0.35,
+   "VTI": 0.182875,
+   "EFA": 0.103075,
+   "EEM": 0.03325,
+   "VNQ": 0.0133,
+   "AGG": 0.463125,
+   "TIP": 0.154375,
+   "GLD": 0.05,
+   "Equity (VTI+EFA+EEM+VNQ)": 0.3325
+  },
+  "65": {
+   "Growth share of 95%": 0.3,
+   "VTI": 0.15675,
+   "EFA": 0.08835,
+   "EEM": 0.0285,
+   "VNQ": 0.0114,
+   "AGG": 0.49875,
+   "TIP": 0.16625,
+   "GLD": 0.05,
+   "Equity (VTI+EFA+EEM+VNQ)": 0.285
+  }
+ },
+ "cases": {
+  "Backtest 1": {
+   "start_age": 25,
+   "end_age": 45,
+   "tdf": "VTIVX",
+   "tdf_name": "Vanguard Target Retirement 2045",
+   "sample": [
+    "2006-07-31",
+    "2026-10-31"
+   ],
+   "metrics": {
+    "Portfolio": {
+     "Annualized average return": 0.08529859003793513,
+     "CAGR": 0.07871900520219399,
+     "Annualized volatility": 0.13543789582469945,
+     "Sharpe ratio": 0.5080255743405556,
+     "Beta vs S&P 500 TR": 0.8481733253921647,
+     "Alpha vs S&P 500 TR (ann.)": -0.018058871345249652,
+     "t-stat alpha vs S&P 500 TR": -1.927293968852523,
+     "Max drawdown": -0.4894435523973265,
+     "Final value of USD 10,000": 46680.55921811968,
+     "Months": 244.0,
+     "Alpha vs target-date fund (ann.)": -0.0031107925529718743,
+     "t-stat alpha vs target-date fund": -0.7349499140546875,
+     "Beta vs target-date fund": 0.9645227820918706,
+     "Information ratio vs target-date fund": -0.29576601895710514,
+     "Tracking error vs target-date fund": 0.019456844778023136
+    },
+    "VTIVX": {
+     "Annualized average return": 0.09105326355939738,
+     "CAGR": 0.08439764769921676,
+     "Annualized volatility": 0.13902186575018963,
+     "Sharpe ratio": 0.5362151592267772,
+     "Beta vs S&P 500 TR": 0.8933415621553565,
+     "Alpha vs S&P 500 TR (ann.)": -0.016928072352974877,
+     "t-stat alpha vs S&P 500 TR": -2.5083569453627637,
+     "Max drawdown": -0.4794464701780041,
+     "Final value of USD 10,000": 51939.87006320616,
+     "Months": 244.0,
+     "Alpha vs target-date fund (ann.)": NaN,
+     "t-stat alpha vs target-date fund": NaN,
+     "Beta vs target-date fund": NaN,
+     "Information ratio vs target-date fund": NaN,
+     "Tracking error vs target-date fund": NaN
+    },
+    "S&P 500 TR": {
+     "Annualized average return": 0.11889996522833148,
+     "CAGR": 0.11271610045515668,
+     "Annualized volatility": 0.1519848976277277,
+     "Sharpe ratio": 0.6736945596994655,
+     "Beta vs S&P 500 TR": 1.0,
+     "Alpha vs S&P 500 TR (ann.)": 0.0,
+     "t-stat alpha vs S&P 500 TR": NaN,
+     "Max drawdown": -0.5094876760691069,
+     "Final value of USD 10,000": 87730.155634405,
+     "Months": 244.0,
+     "Alpha vs target-date fund (ann.)": NaN,
+     "t-stat alpha vs target-date fund": NaN,
+     "Beta vs target-date fund": NaN,
+     "Information ratio vs target-date fund": NaN,
+     "Tracking error vs target-date fund": NaN
+    }
+   },
+   "avg_turnover": 0.04393091801072815,
+   "total_cost": 0.0010825050488276456,
+   "avg_growth_share": 0.8590163934426231,
+   "final_weights_drifted": {
+    "VTI": 0.34713515738024525,
+    "EFA": 0.19299375708132854,
+    "EEM": 0.06077592653695544,
+    "VNQ": 0.023344868359961694,
+    "AGG": 0.24260174383810298,
+    "TIP": 0.0810387597888567,
+    "GLD": 0.052109787014549463
+   },
+   "current_target": {
+    "VTI": 0.339625,
+    "EFA": 0.19142499999999998,
+    "EEM": 0.06175,
+    "VNQ": 0.0247,
+    "AGG": 0.24937499999999996,
+    "TIP": 0.08312499999999999,
+    "GLD": 0.05
+   },
+   "rolling_beta_first_last": {
+    "Portfolio": [
+     1.0000892048331935,
+     0.663057326328163
+    ],
+    "VTIVX": [
+     0.9646285602614909,
+     0.7721257404804969
+    ]
+   },
+   "active_return_ann": -0.005754673521462244,
+   "worst_month": {
+    "Portfolio": [
+     "2008-10-31",
+     -0.18787991164974838
+    ],
+    "VTIVX": [
+     "2008-10-31",
+     -0.16842987640794693
+    ],
+    "S&P 500 TR": [
+     "2008-10-31",
+     -0.16795056120710483
+    ]
+   },
+   "calendar_years": {
+    "Portfolio": {
+     "2006": 0.13161775415241217,
+     "2007": 0.09801867030468703,
+     "2008": -0.3525623300465277,
+     "2009": 0.29954747076297306,
+     "2010": 0.15471871685713312,
+     "2011": -0.02686401538307548,
+     "2012": 0.15857596115530437,
+     "2013": 0.18784620564634547,
+     "2014": 0.052011108902574765,
+     "2015": -0.019938764426083777,
+     "2016": 0.08087471757157605,
+     "2017": 0.19938452146267127,
+     "2018": -0.07303788022559587,
+     "2019": 0.23367089139572328,
+     "2020": 0.15281180432262031,
+     "2021": 0.14795751844994376,
+     "2022": -0.1616145052226169,
+     "2023": 0.17165252416720955,
+     "2024": 0.1228395385890575,
+     "2025": 0.20610163838714524,
+     "2026": 0.07301286589830225
+    },
+    "VTIVX": {
+     "2006": 0.11798732294946723,
+     "2007": 0.07441972558247323,
+     "2008": -0.3451211139923157,
+     "2009": 0.2814932058679309,
+     "2010": 0.1519050107446882,
+     "2011": -0.02490643817489091,
+     "2012": 0.15559994799757138,
+     "2013": 0.24378802026935054,
+     "2014": 0.07161169243735577,
+     "2015": -0.015448135969802768,
+     "2016": 0.08858013167423806,
+     "2017": 0.21429108978921274,
+     "2018": -0.07895337080392595,
+     "2019": 0.2494385043876859,
+     "2020": 0.16307523365211063,
+     "2021": 0.16163674037607123,
+     "2022": -0.17376693857694547,
+     "2023": 0.19498487519265262,
+     "2024": 0.138923062030192,
+     "2025": 0.20007347859543834,
+     "2026": 0.09067350486439762
+    },
+    "S&P 500 TR": {
+     "2006": 0.12743477397574243,
+     "2007": 0.0549373111819591,
+     "2008": -0.3699761113271861,
+     "2009": 0.26464233829787487,
+     "2010": 0.15063403486394544,
+     "2011": 0.021118153857239363,
+     "2012": 0.16003224238602698,
+     "2013": 0.32388484669706696,
+     "2014": 0.1368835837618163,
+     "2015": 0.013837640885860925,
+     "2016": 0.11959913306315362,
+     "2017": 0.21831591555840846,
+     "2018": -0.043842333247031795,
+     "2019": 0.3148636179238713,
+     "2020": 0.18398831564768447,
+     "2021": 0.28705369259327873,
+     "2022": -0.18110888886303,
+     "2023": 0.26287659524670315,
+     "2024": 0.25019681916030434,
+     "2025": 0.1787997220328028,
+     "2026": 0.1176502933033472
+    }
+   }
+  },
+  "Backtest 2": {
+   "start_age": 45,
+   "end_age": 65,
+   "tdf": "VTTVX",
+   "tdf_name": "Vanguard Target Retirement 2025",
+   "sample": [
+    "2006-07-31",
+    "2026-10-31"
+   ],
+   "metrics": {
+    "Portfolio": {
+     "Annualized average return": 0.06189591446492217,
+     "CAGR": 0.05935732923923753,
+     "Annualized volatility": 0.09014317800625976,
+     "Sharpe ratio": 0.5033751130853555,
+     "Beta vs S&P 500 TR": 0.5321270429588086,
+     "Alpha vs S&P 500 TR (ann.)": -0.00910787406958355,
+     "t-stat alpha vs S&P 500 TR": -1.010714560084806,
+     "Max drawdown": -0.33268422683690035,
+     "Final value of USD 10,000": 32299.589624483033,
+     "Months": 244.0,
+     "Alpha vs target-date fund (ann.)": 0.0009019076758281835,
+     "t-stat alpha vs target-date fund": 0.19745717574583677,
+     "Beta vs target-date fund": 0.8050868629762361,
+     "Information ratio vs target-date fund": -0.33526743333361636,
+     "Tracking error vs target-date fund": 0.029418118229861574
+    },
+    "VTTVX": {
+     "Annualized average return": 0.07175885145735272,
+     "CAGR": 0.06777786284522791,
+     "Annualized volatility": 0.10904790886687706,
+     "Sharpe ratio": 0.50643008936223,
+     "Beta vs S&P 500 TR": 0.6881680813736761,
+     "Alpha vs S&P 500 TR (ann.)": -0.015218865544124762,
+     "t-stat alpha vs S&P 500 TR": -2.171397290874263,
+     "Max drawdown": -0.4246895542727348,
+     "Final value of USD 10,000": 37941.27265033723,
+     "Months": 244.0,
+     "Alpha vs target-date fund (ann.)": NaN,
+     "t-stat alpha vs target-date fund": NaN,
+     "Beta vs target-date fund": NaN,
+     "Information ratio vs target-date fund": NaN,
+     "Tracking error vs target-date fund": NaN
+    },
+    "S&P 500 TR": {
+     "Annualized average return": 0.11889996522833148,
+     "CAGR": 0.11271610045515668,
+     "Annualized volatility": 0.1519848976277277,
+     "Sharpe ratio": 0.6736945596994655,
+     "Beta vs S&P 500 TR": 1.0,
+     "Alpha vs S&P 500 TR (ann.)": 0.0,
+     "t-stat alpha vs S&P 500 TR": NaN,
+     "Max drawdown": -0.5094876760691069,
+     "Final value of USD 10,000": 87730.155634405,
+     "Months": 244.0,
+     "Alpha vs target-date fund (ann.)": NaN,
+     "t-stat alpha vs target-date fund": NaN,
+     "Beta vs target-date fund": NaN,
+     "Information ratio vs target-date fund": NaN,
+     "Tracking error vs target-date fund": NaN
+    }
+   },
+   "avg_turnover": 0.05429650828563317,
+   "total_cost": 0.001037009184988708,
+   "avg_growth_share": 0.4967213114754097,
+   "final_weights_drifted": {
+    "VTI": 0.16224328685006761,
+    "EFA": 0.09020100910182298,
+    "EEM": 0.028405322460360618,
+    "VNQ": 0.010910874606842326,
+    "AGG": 0.4913422963432692,
+    "TIP": 0.16412812907906912,
+    "GLD": 0.05276908155856809
+   },
+   "current_target": {
+    "VTI": 0.15675,
+    "EFA": 0.08835,
+    "EEM": 0.028499999999999998,
+    "VNQ": 0.011399999999999999,
+    "AGG": 0.4987499999999999,
+    "TIP": 0.16624999999999998,
+    "GLD": 0.05
+   },
+   "rolling_beta_first_last": {
+    "Portfolio": [
+     0.6692790471004852,
+     0.40793778141797576
+    ],
+    "VTTVX": [
+     0.8435494716845705,
+     0.5284713952468401
+    ]
+   },
+   "active_return_ann": -0.00986293699243056,
+   "worst_month": {
+    "Portfolio": [
+     "2008-10-31",
+     -0.13867416981937997
+    ],
+    "VTTVX": [
+     "2008-10-31",
+     -0.14882487560446078
+    ],
+    "S&P 500 TR": [
+     "2008-10-31",
+     -0.16795056120710483
+    ]
+   },
+   "calendar_years": {
+    "Portfolio": {
+     "2006": 0.10379672384369099,
+     "2007": 0.09778403907337818,
+     "2008": -0.22853839812300591,
+     "2009": 0.21485046202058,
+     "2010": 0.1303384513669794,
+     "2011": 0.022178808815835227,
+     "2012": 0.11247029257161145,
+     "2013": 0.0941425171929855,
+     "2014": 0.05199418294641944,
+     "2015": -0.01441134711164993,
+     "2016": 0.05656961364140112,
+     "2017": 0.12353499210383911,
+     "2018": -0.03911629409396422,
+     "2019": 0.16259387674671744,
+     "2020": 0.1272176567622656,
+     "2021": 0.07952409773298896,
+     "2022": -0.14044016285006033,
+     "2023": 0.11003969745905207,
+     "2024": 0.07142483395588073,
+     "2025": 0.14776739579627618,
+     "2026": 0.03013278103935657
+    },
+    "VTTVX": {
+     "2006": 0.11164898315699134,
+     "2007": 0.07566303937274732,
+     "2008": -0.3000602969544105,
+     "2009": 0.24814198081591354,
+     "2010": 0.13835063138078985,
+     "2011": -0.003439227278380752,
+     "2012": 0.13277016385941787,
+     "2013": 0.18147302991608627,
+     "2014": 0.07171454188954152,
+     "2015": -0.008201344676127542,
+     "2016": 0.07473819230942658,
+     "2017": 0.15946020340849154,
+     "2018": -0.05146374238821605,
+     "2019": 0.1963097090883641,
+     "2020": 0.1331048472010108,
+     "2021": 0.09786024777928026,
+     "2022": -0.15566264948447017,
+     "2023": 0.14567781960526616,
+     "2024": 0.09412055645499029,
+     "2025": 0.14623980859813623,
+     "2026": 0.05463659703776824
+    },
+    "S&P 500 TR": {
+     "2006": 0.12743477397574243,
+     "2007": 0.0549373111819591,
+     "2008": -0.3699761113271861,
+     "2009": 0.26464233829787487,
+     "2010": 0.15063403486394544,
+     "2011": 0.021118153857239363,
+     "2012": 0.16003224238602698,
+     "2013": 0.32388484669706696,
+     "2014": 0.1368835837618163,
+     "2015": 0.013837640885860925,
+     "2016": 0.11959913306315362,
+     "2017": 0.21831591555840846,
+     "2018": -0.043842333247031795,
+     "2019": 0.3148636179238713,
+     "2020": 0.18398831564768447,
+     "2021": 0.28705369259327873,
+     "2022": -0.18110888886303,
+     "2023": 0.26287659524670315,
+     "2024": 0.25019681916030434,
+     "2025": 0.1787997220328028,
+     "2026": 0.1176502933033472
+    }
+   }
+  }
+ },
+ "regressions": [
+  {
+   "case": "Backtest 1",
+   "regressor": "S&P 500 TR",
+   "alpha (monthly)": -0.001504905945437471,
+   "t(alpha)": -1.927293968852523,
+   "alpha x12": -0.018058871345249652,
+   "beta": 0.8481733253921647,
+   "t(beta)": 48.44452308472757,
+   "R2": 0.9065229887321529,
+   "n": 244
+  },
+  {
+   "case": "Backtest 1",
+   "regressor": "VTIVX",
+   "alpha (monthly)": -0.00025923271274765617,
+   "t(alpha)": -0.7349499140546875,
+   "alpha x12": -0.0031107925529718743,
+   "beta": 0.9645227820918706,
+   "t(beta)": 110.79337923413789,
+   "R2": 0.980666560869692,
+   "n": 244
+  },
+  {
+   "case": "Backtest 2",
+   "regressor": "S&P 500 TR",
+   "alpha (monthly)": -0.0007589895057986291,
+   "t(alpha)": -1.010714560084806,
+   "alpha x12": -0.00910787406958355,
+   "beta": 0.5321270429588086,
+   "t(beta)": 31.603090288415466,
+   "R2": 0.804957515053395,
+   "n": 244
+  },
+  {
+   "case": "Backtest 2",
+   "regressor": "VTTVX",
+   "alpha (monthly)": 7.515897298568196e-05,
+   "t(alpha)": 0.19745717574583677,
+   "alpha x12": 0.0009019076758281835,
+   "beta": 0.8050868629762361,
+   "t(beta)": 67.15995301937102,
+   "R2": 0.949078995683055,
+   "n": 244
+  }
+ ],
+ "interpretation": {
+  "Backtest 1": [
+   "**Average return.** 8.5% a year on average (arithmetic), below the 9.1% of VTIVX. Compounded, the portfolio grew 7.9% a year: USD 10,000 became USD 46,681 (fund: USD 51,940; S&P 500: USD 87,730).",
+   "**Volatility.** 13.5% a year, versus 13.9% for VTIVX and 15.2% for the S&P 500: a typical year's return moved about 14 percentage points around its average.",
+   "**Sharpe ratio.** 0.51 versus 0.54 for VTIVX: per unit of total risk the portfolio earned about the same return above Treasury bills compared with the fund.",
+   "**Beta.** 0.85: in a month when the S&P 500 beat T-bills by 10%, the portfolio beat them by about 8.5% on average. It is an average of an exposure that falls along the path (see the rolling beta).",
+   "**Alpha vs S&P 500.** -1.81% a year, significant only at the 10% level (t = -1.93). It measures return not explained by US large-cap exposure, i.e. the net effect of international equities, bonds and gold, not stock-picking skill.",
+   "**Alpha vs VTIVX.** -0.31% a year (t = -0.73, not statistically different from zero), with beta 0.96 to the fund.",
+   "**Information ratio vs VTIVX.** -0.30: the portfolio underperformed the fund by 0.58% a year on average, with a tracking error of 1.95%.",
+   "**Max drawdown.** -48.9% at worst from a previous peak, versus -47.9% for VTIVX and -50.9% for the S&P 500."
+  ],
+  "Backtest 2": [
+   "**Average return.** 6.2% a year on average (arithmetic), below the 7.2% of VTTVX. Compounded, the portfolio grew 5.9% a year: USD 10,000 became USD 32,300 (fund: USD 37,941; S&P 500: USD 87,730).",
+   "**Volatility.** 9.0% a year, versus 10.9% for VTTVX and 15.2% for the S&P 500: a typical year's return moved about 9 percentage points around its average.",
+   "**Sharpe ratio.** 0.50 versus 0.51 for VTTVX: per unit of total risk the portfolio earned about the same return above Treasury bills compared with the fund.",
+   "**Beta.** 0.53: in a month when the S&P 500 beat T-bills by 10%, the portfolio beat them by about 5.3% on average. It is an average of an exposure that falls along the path (see the rolling beta).",
+   "**Alpha vs S&P 500.** -0.91% a year, not statistically different from zero (t = -1.01). It measures return not explained by US large-cap exposure, i.e. the net effect of international equities, bonds and gold, not stock-picking skill.",
+   "**Alpha vs VTTVX.** 0.09% a year (t = 0.20, not statistically different from zero), with beta 0.81 to the fund.",
+   "**Information ratio vs VTTVX.** -0.34: the portfolio underperformed the fund by 0.99% a year on average, with a tracking error of 2.94%.",
+   "**Max drawdown.** -33.3% at worst from a previous peak, versus -42.5% for VTTVX and -50.9% for the S&P 500."
+  ]
+ },
+ "robustness": [
+  {
+   "Case": "Backtest 1",
+   "Variant": "Costs 0 bps",
+   "CAGR": 0.07874231196853776,
+   "Ann. return": 0.08532016840420159,
+   "Volatility": 0.13543668541556333,
+   "Sharpe": 0.5081894566153198,
+   "Beta": 0.8481670680831185,
+   "Max drawdown": -0.4894316800797268,
+   "IR vs TDF": -0.29467463480230693,
+   "Final USD 10k": 46701.07126642482
+  },
+  {
+   "Case": "Backtest 1",
+   "Variant": "Costs 5 bps (base case)",
+   "CAGR": 0.07871900520219399,
+   "Ann. return": 0.08529859003793513,
+   "Volatility": 0.13543789582469945,
+   "Sharpe": 0.5080255743405556,
+   "Beta": 0.8481733253921647,
+   "Max drawdown": -0.4894435523973265,
+   "IR vs TDF": -0.29576601895710514,
+   "Final USD 10k": 46680.55921811968
+  },
+  {
+   "Case": "Backtest 1",
+   "Variant": "Costs 10 bps",
+   "CAGR": 0.07869569815565813,
+   "Ann. return": 0.08527701167166873,
+   "Volatility": 0.1354391113217482,
+   "Sharpe": 0.5078616758504216,
+   "Beta": 0.8481795827012106,
+   "Max drawdown": -0.48945542471492587,
+   "IR vs TDF": -0.2968567319747257,
+   "Final USD 10k": 46660.05548978294
+  },
+  {
+   "Case": "Backtest 1",
+   "Variant": "Costs 20 bps",
+   "CAGR": 0.07864908322186293,
+   "Ann. return": 0.0852338549391362,
+   "Volatility": 0.13544155757903545,
+   "Sharpe": 0.5075338303017642,
+   "Beta": 0.848192097319302,
+   "Max drawdown": -0.4894791693501246,
+   "IR vs TDF": -0.2990361216862901,
+   "Final USD 10k": 46619.072980550576
+  },
+  {
+   "Case": "Backtest 1",
+   "Variant": "Costs 5 bps + initial set-up cost",
+   "CAGR": 0.07869247301763482,
+   "Ann. return": 0.085273816734092,
+   "Volatility": 0.13543787954384925,
+   "Sharpe": 0.5078407295614693,
+   "Beta": 0.8481803093432089,
+   "Max drawdown": -0.4894435523973262,
+   "IR vs TDF": -0.29714424256454364,
+   "Final USD 10k": 46657.21893851082
+  },
+  {
+   "Case": "Backtest 1",
+   "Variant": "Linear path, same end points",
+   "CAGR": 0.07482889831108985,
+   "Ann. return": 0.08074274480749277,
+   "Volatility": 0.12853772628665114,
+   "Sharpe": 0.4998848938916612,
+   "Beta": 0.8003352735857809,
+   "Max drawdown": -0.4762123201718441,
+   "IR vs TDF": -0.42620839018242335,
+   "Final USD 10k": 43374.36559787594
+  },
+  {
+   "Case": "Backtest 1",
+   "Variant": "Static at average growth share (85.9%)",
+   "CAGR": 0.08220163714283513,
+   "Ann. return": 0.08798064260032046,
+   "Volatility": 0.1314517325565654,
+   "Sharpe": 0.5440836572590034,
+   "Beta": 0.827313692615071,
+   "Max drawdown": -0.4435744751129097,
+   "IR vs TDF": -0.16519125648942232,
+   "Final USD 10k": 49842.497305158184
+  },
+  {
+   "Case": "Backtest 2",
+   "Variant": "Costs 0 bps",
+   "CAGR": 0.05938561846290891,
+   "Ann. return": 0.06192254742694275,
+   "Volatility": 0.09014095441665933,
+   "Sharpe": 0.5036824687065501,
+   "Beta": 0.5321168936521179,
+   "Max drawdown": -0.3326636829897822,
+   "IR vs TDF": -0.33436244406581367,
+   "Final USD 10k": 32317.13231699997
+  },
+  {
+   "Case": "Backtest 2",
+   "Variant": "Costs 5 bps (base case)",
+   "CAGR": 0.05935732923923753,
+   "Ann. return": 0.06189591446492217,
+   "Volatility": 0.09014317800625976,
+   "Sharpe": 0.5033751130853555,
+   "Beta": 0.5321270429588086,
+   "Max drawdown": -0.33268422683690035,
+   "IR vs TDF": -0.33526743333361636,
+   "Final USD 10k": 32299.589624483033
+  },
+  {
+   "Case": "Backtest 2",
+   "Variant": "Costs 10 bps",
+   "CAGR": 0.05932903954195656,
+   "Ann. return": 0.061869281502901524,
+   "Volatility": 0.09014541374400976,
+   "Sharpe": 0.5030677040614076,
+   "Beta": 0.532137192265499,
+   "Max drawdown": -0.33270477068401905,
+   "IR vs TDF": -0.33617199347587245,
+   "Final USD 10k": 32282.055693102608
+  },
+  {
+   "Case": "Backtest 2",
+   "Variant": "Costs 20 bps",
+   "CAGR": 0.0592724587262885,
+   "Ann. return": 0.06181601557886021,
+   "Volatility": 0.09014992166033813,
+   "Sharpe": 0.5024527263372206,
+   "Beta": 0.5321574908788801,
+   "Max drawdown": -0.33274585837825554,
+   "IR vs TDF": -0.33797981261482063,
+   "Final USD 10k": 32247.01409767135
+  },
+  {
+   "Case": "Backtest 2",
+   "Variant": "Costs 5 bps + initial set-up cost",
+   "CAGR": 0.05933127327467358,
+   "Ann. return": 0.06187108204440975,
+   "Volatility": 0.09014194919517683,
+   "Sharpe": 0.5031021934696673,
+   "Beta": 0.5321340435756933,
+   "Max drawdown": -0.33268422683690035,
+   "IR vs TDF": -0.3361721135861506,
+   "Final USD 10k": 32283.439829670675
+  },
+  {
+   "Case": "Backtest 2",
+   "Variant": "Linear path, same end points",
+   "CAGR": 0.05846441679107084,
+   "Ann. return": 0.06079138120406628,
+   "Volatility": 0.08727894036184006,
+   "Sharpe": 0.5073630832226602,
+   "Beta": 0.5131286346329939,
+   "Max drawdown": -0.3158640544632717,
+   "IR vs TDF": -0.3439061400036734,
+   "Final USD 10k": 31750.507590011755
+  },
+  {
+   "Case": "Backtest 2",
+   "Variant": "Static at average growth share (49.7%)",
+   "CAGR": 0.06472452072495827,
+   "Ann. return": 0.06653832542293878,
+   "Volatility": 0.0853779456499355,
+   "Sharpe": 0.5865308022603217,
+   "Beta": 0.5067861590320597,
+   "Max drawdown": -0.24643294426635587,
+   "IR vs TDF": -0.1429406955445259,
+   "Final USD 10k": 35795.15159322411
+  }
+ ],
+ "crises": [
+  {
+   "Case": "Backtest 1",
+   "Window": "GFC (Nov 2007-Feb 2009)",
+   "Series": "Portfolio",
+   "Cumulative return": -0.4894435523973263,
+   "Max drawdown": -0.4894435523973263
+  },
+  {
+   "Case": "Backtest 1",
+   "Window": "GFC (Nov 2007-Feb 2009)",
+   "Series": "VTIVX",
+   "Cumulative return": -0.4794464701780041,
+   "Max drawdown": -0.4794464701780041
+  },
+  {
+   "Case": "Backtest 1",
+   "Window": "GFC (Nov 2007-Feb 2009)",
+   "Series": "S&P 500 TR",
+   "Cumulative return": -0.5094876760691069,
+   "Max drawdown": -0.5094876760691069
+  },
+  {
+   "Case": "Backtest 1",
+   "Window": "COVID crash (Feb-Mar 2020)",
+   "Series": "Portfolio",
+   "Cumulative return": -0.16763388005525792,
+   "Max drawdown": -0.16763388005525792
+  },
+  {
+   "Case": "Backtest 1",
+   "Window": "COVID crash (Feb-Mar 2020)",
+   "Series": "VTIVX",
+   "Cumulative return": -0.19059300809393898,
+   "Max drawdown": -0.19059300809393898
+  },
+  {
+   "Case": "Backtest 1",
+   "Window": "COVID crash (Feb-Mar 2020)",
+   "Series": "S&P 500 TR",
+   "Cumulative return": -0.19566475418829188,
+   "Max drawdown": -0.19566475418829188
+  },
+  {
+   "Case": "Backtest 1",
+   "Window": "2022 rate shock (Jan-Dec 2022)",
+   "Series": "Portfolio",
+   "Cumulative return": -0.1616145052226169,
+   "Max drawdown": -0.2256615801872881
+  },
+  {
+   "Case": "Backtest 1",
+   "Window": "2022 rate shock (Jan-Dec 2022)",
+   "Series": "VTIVX",
+   "Cumulative return": -0.17376693857694547,
+   "Max drawdown": -0.24101483204900942
+  },
+  {
+   "Case": "Backtest 1",
+   "Window": "2022 rate shock (Jan-Dec 2022)",
+   "Series": "S&P 500 TR",
+   "Cumulative return": -0.18110888886303,
+   "Max drawdown": -0.23867343686882003
+  },
+  {
+   "Case": "Backtest 2",
+   "Window": "GFC (Nov 2007-Feb 2009)",
+   "Series": "Portfolio",
+   "Cumulative return": -0.33268422683690035,
+   "Max drawdown": -0.33268422683690035
+  },
+  {
+   "Case": "Backtest 2",
+   "Window": "GFC (Nov 2007-Feb 2009)",
+   "Series": "VTTVX",
+   "Cumulative return": -0.42468955427273514,
+   "Max drawdown": -0.42468955427273514
+  },
+  {
+   "Case": "Backtest 2",
+   "Window": "GFC (Nov 2007-Feb 2009)",
+   "Series": "S&P 500 TR",
+   "Cumulative return": -0.5094876760691069,
+   "Max drawdown": -0.5094876760691069
+  },
+  {
+   "Case": "Backtest 2",
+   "Window": "COVID crash (Feb-Mar 2020)",
+   "Series": "Portfolio",
+   "Cumulative return": -0.0872595512777854,
+   "Max drawdown": -0.0872595512777854
+  },
+  {
+   "Case": "Backtest 2",
+   "Window": "COVID crash (Feb-Mar 2020)",
+   "Series": "VTTVX",
+   "Cumulative return": -0.12953629944952805,
+   "Max drawdown": -0.12953629944952805
+  },
+  {
+   "Case": "Backtest 2",
+   "Window": "COVID crash (Feb-Mar 2020)",
+   "Series": "S&P 500 TR",
+   "Cumulative return": -0.19566475418829188,
+   "Max drawdown": -0.19566475418829188
+  },
+  {
+   "Case": "Backtest 2",
+   "Window": "2022 rate shock (Jan-Dec 2022)",
+   "Series": "Portfolio",
+   "Cumulative return": -0.14044016285006033,
+   "Max drawdown": -0.1808089142411453
+  },
+  {
+   "Case": "Backtest 2",
+   "Window": "2022 rate shock (Jan-Dec 2022)",
+   "Series": "VTTVX",
+   "Cumulative return": -0.15566264948447017,
+   "Max drawdown": -0.2035397249851102
+  },
+  {
+   "Case": "Backtest 2",
+   "Window": "2022 rate shock (Jan-Dec 2022)",
+   "Series": "S&P 500 TR",
+   "Cumulative return": -0.18110888886303,
+   "Max drawdown": -0.23867343686882003
+  }
+ ],
+ "quantstats_check": [
+  {
+   "case": "Backtest 1",
+   "metric": "Annualized volatility",
+   "ours": 0.13543789582469945,
+   "quantstats": 0.13543789582469945,
+   "abs diff": 0.0
+  },
+  {
+   "case": "Backtest 1",
+   "metric": "Sharpe ratio",
+   "ours": 0.5080255743405556,
+   "quantstats": 0.5080255743405556,
+   "abs diff": 0.0
+  },
+  {
+   "case": "Backtest 1",
+   "metric": "Beta vs S&P 500 TR",
+   "ours": 0.8481733253921647,
+   "quantstats": 0.8481733253921638,
+   "abs diff": 8.881784197001252e-16
+  },
+  {
+   "case": "Backtest 1",
+   "metric": "Alpha vs S&P 500 TR (ann.)",
+   "ours": -0.018058871345249652,
+   "quantstats": -0.018058871345249552,
+   "abs diff": 1.0061396160665481e-16
+  },
+  {
+   "case": "Backtest 1",
+   "metric": "Information ratio (x sqrt 12)",
+   "ours": -0.29576601895710514,
+   "quantstats": -0.29576601895710514,
+   "abs diff": 0.0
+  },
+  {
+   "case": "Backtest 1",
+   "metric": "Max drawdown",
+   "ours": -0.4894435523973265,
+   "quantstats": -0.4894435523973265,
+   "abs diff": 0.0
+  },
+  {
+   "case": "Backtest 1",
+   "metric": "CAGR",
+   "ours": 0.07871900520219399,
+   "quantstats": 0.07871900520219399,
+   "abs diff": 0.0
+  },
+  {
+   "case": "Backtest 2",
+   "metric": "Annualized volatility",
+   "ours": 0.09014317800625976,
+   "quantstats": 0.09014317800625976,
+   "abs diff": 0.0
+  },
+  {
+   "case": "Backtest 2",
+   "metric": "Sharpe ratio",
+   "ours": 0.5033751130853555,
+   "quantstats": 0.5033751130853555,
+   "abs diff": 0.0
+  },
+  {
+   "case": "Backtest 2",
+   "metric": "Beta vs S&P 500 TR",
+   "ours": 0.5321270429588086,
+   "quantstats": 0.5321270429588077,
+   "abs diff": 8.881784197001252e-16
+  },
+  {
+   "case": "Backtest 2",
+   "metric": "Alpha vs S&P 500 TR (ann.)",
+   "ours": -0.00910787406958355,
+   "quantstats": -0.009107874069583454,
+   "abs diff": 9.540979117872439e-17
+  },
+  {
+   "case": "Backtest 2",
+   "metric": "Information ratio (x sqrt 12)",
+   "ours": -0.33526743333361636,
+   "quantstats": -0.33526743333361636,
+   "abs diff": 0.0
+  },
+  {
+   "case": "Backtest 2",
+   "metric": "Max drawdown",
+   "ours": -0.33268422683690035,
+   "quantstats": -0.33268422683690035,
+   "abs diff": 0.0
+  },
+  {
+   "case": "Backtest 2",
+   "metric": "CAGR",
+   "ours": 0.05935732923923753,
+   "quantstats": 0.05935732923923753,
+   "abs diff": 0.0
+  }
+ ],
+ "checks_units": {
+  "max_abs_diff": {
+   "Backtest 1": 8.881784197001252e-15,
+   "Backtest 2": 1.7763568394002505e-15
+  },
+  "hand_months": [
+   "2007-01-31",
+   "2016-06-30"
+  ]
+ },
+ "published_check": {
+  "max_abs_dev_pp": 0.027944354500970547,
+  "rows": [
+   {
+    "fund": "VTIVX",
+    "year": 2016,
+    "ours (%)": 8.858013167423806,
+    "published (%)": 8.87,
+    "diff (pp)": -0.011986832576193152
+   },
+   {
+    "fund": "VTIVX",
+    "year": 2017,
+    "ours (%)": 21.429108978921274,
+    "published (%)": 21.42,
+    "diff (pp)": 0.009108978921272382
+   },
+   {
+    "fund": "VTIVX",
+    "year": 2018,
+    "ours (%)": -7.895337080392595,
+    "published (%)": -7.9,
+    "diff (pp)": 0.004662919607405058
+   },
+   {
+    "fund": "VTIVX",
+    "year": 2019,
+    "ours (%)": 24.94385043876859,
+    "published (%)": 24.94,
+    "diff (pp)": 0.003850438768587594
+   },
+   {
+    "fund": "VTIVX",
+    "year": 2020,
+    "ours (%)": 16.30752336521106,
+    "published (%)": 16.3,
+    "diff (pp)": 0.007523365211060451
+   },
+   {
+    "fund": "VTIVX",
+    "year": 2021,
+    "ours (%)": 16.163674037607123,
+    "published (%)": 16.16,
+    "diff (pp)": 0.0036740376071229264
+   },
+   {
+    "fund": "VTIVX",
+    "year": 2022,
+    "ours (%)": -17.376693857694548,
+    "published (%)": -17.36,
+    "diff (pp)": -0.016693857694548342
+   },
+   {
+    "fund": "VTIVX",
+    "year": 2023,
+    "ours (%)": 19.49848751926526,
+    "published (%)": 19.48,
+    "diff (pp)": 0.018487519265260488
+   },
+   {
+    "fund": "VTIVX",
+    "year": 2024,
+    "ours (%)": 13.8923062030192,
+    "published (%)": 13.91,
+    "diff (pp)": -0.01769379698080087
+   },
+   {
+    "fund": "VTIVX",
+    "year": 2025,
+    "ours (%)": 20.007347859543835,
+    "published (%)": 19.99,
+    "diff (pp)": 0.01734785954383611
+   },
+   {
+    "fund": "VTTVX",
+    "year": 2016,
+    "ours (%)": 7.473819230942658,
+    "published (%)": 7.48,
+    "diff (pp)": -0.006180769057342772
+   },
+   {
+    "fund": "VTTVX",
+    "year": 2017,
+    "ours (%)": 15.946020340849154,
+    "published (%)": 15.94,
+    "diff (pp)": 0.006020340849154593
+   },
+   {
+    "fund": "VTTVX",
+    "year": 2018,
+    "ours (%)": -5.146374238821605,
+    "published (%)": -5.15,
+    "diff (pp)": 0.0036257611783954147
+   },
+   {
+    "fund": "VTTVX",
+    "year": 2019,
+    "ours (%)": 19.63097090883641,
+    "published (%)": 19.63,
+    "diff (pp)": 0.0009709088364111551
+   },
+   {
+    "fund": "VTTVX",
+    "year": 2020,
+    "ours (%)": 13.31048472010108,
+    "published (%)": 13.3,
+    "diff (pp)": 0.010484720101079148
+   },
+   {
+    "fund": "VTTVX",
+    "year": 2021,
+    "ours (%)": 9.786024777928027,
+    "published (%)": 9.8,
+    "diff (pp)": -0.013975222071973548
+   },
+   {
+    "fund": "VTTVX",
+    "year": 2022,
+    "ours (%)": -15.566264948447017,
+    "published (%)": -15.55,
+    "diff (pp)": -0.016264948447016536
+   },
+   {
+    "fund": "VTTVX",
+    "year": 2023,
+    "ours (%)": 14.567781960526617,
+    "published (%)": 14.55,
+    "diff (pp)": 0.017781960526615848
+   },
+   {
+    "fund": "VTTVX",
+    "year": 2024,
+    "ours (%)": 9.412055645499029,
+    "published (%)": 9.44,
+    "diff (pp)": -0.027944354500970547
+   },
+   {
+    "fund": "VTTVX",
+    "year": 2025,
+    "ours (%)": 14.623980859813624,
+    "published (%)": 14.6,
+    "diff (pp)": 0.023980859813624633
+   }
+  ],
+  "sources": [
+   "https://workplace.vanguard.com/iippdf/pdfs/FS306.pdf",
+   "https://workplace.vanguard.com/iippdf/pdfs/FS304.pdf"
+  ]
+ },
+ "checks": {
+  "assertions": "passed",
+  "rolling_beta": {
+   "Backtest 1": {
+    "rolling beta first": 1.0000892048331935,
+    "rolling beta last": 0.663057326328163
+   },
+   "Backtest 2": {
+    "rolling beta first": 0.6692790471004852,
+    "rolling beta last": 0.40793778141797576
+   }
+  }
+ },
+ "diagnostics": {
+  "returns_2013": {
+   "VTI": 0.3344974084264245,
+   "EFA": 0.21444328167189464,
+   "EEM": -0.036484985240608614,
+   "VNQ": 0.023033557041609365,
+   "AGG": -0.019778224121775656,
+   "TIP": -0.08490521603087497,
+   "GLD": -0.2832983601746558
+  },
+  "active_to_2012": {
+   "Backtest 1": 0.007568923432251847,
+   "Backtest 2": 0.00992569744200271
+  },
+  "active_second_decade": {
+   "Backtest 1": -0.010391388781126318,
+   "Backtest 2": -0.01671819962266243
+  },
+  "active_2013": {
+   "Backtest 1": -0.05594181462300507,
+   "Backtest 2": -0.08733051272310077
+  }
+ },
+ "conclusions": [
+  "**Conclusions.**",
+  "1. *The rule does what it promises: risk falls with age.* The 36-month beta to the S&P 500 fell from 1.00 to 0.66 in Backtest 1 and from 0.67 to 0.41 in Backtest 2. Volatility was 13.5% for the young investor and 9.0% for the older one.",
+  "2. *It did not beat the target-date funds.* In Backtest 1 the CAGR was 7.87% against 8.44% for VTIVX, at similar risk (volatility 13.5% vs 13.9%). The portfolio was ahead of the fund until the end of 2012 (+0.76% a year). It lost that lead in 2013, when gold returned -28%, TIPS -8% and emerging markets -4% while US stocks gained 33%, and fell further behind after mid-2016 (-1.04% a year), when US large caps led. Alpha against the fund is -0.31% a year (t = -0.73), not statistically different from zero.",
+  "3. *Near retirement it traded return for safety.* In Backtest 2 the CAGR was 5.94% against 6.78% for VTTVX, with lower volatility (9.0% vs 10.9%) and a smaller worst fall (-33% vs -42%). Alpha against the fund is 0.09% with beta 0.81: the gap is the price of holding less risk. In the 2008 crisis this investor lost 33%, against 42% for VTTVX and 51% for the S&P 500.",
+  "4. *Trading costs are not the issue.* Moving from 5 to 20 bps changes the CAGR by at most 0.01 percentage points. Fund expenses (about 0.2% a year for the ETF mix at age 25, against 0.08% for a Vanguard target-date fund) matter more.",
+  "5. *Robustness.* A static mix at the same average growth share earned more in this sample (8.22% and 6.47%), because the 2008 crash arrived when the glide path held more equities than its average and the strong markets after 2016 arrived when it held less. This reflects the order of returns in one 20-year sample. A single lump sum without contributions or withdrawals cannot show the benefit a glide path targets: protecting a large balance when withdrawals begin.",
+  "*For the client:* the strategy is a transparent, rules-based, do-it-yourself target-date plan with lower risk near retirement. An investor who values simplicity and the lowest fees could reach similar outcomes with a single Vanguard target-date fund."
+ ]
+}
