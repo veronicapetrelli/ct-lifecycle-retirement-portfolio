@@ -76,6 +76,7 @@ def test_app_default_view_matches_notebook():
         assert not at.exception
         final = ref["cases"][label]["metrics"]["Portfolio"]["Final value of USD 10,000"]
         cagr = ref["cases"][label]["metrics"]["Portfolio"]["CAGR"]
-        values = {m.label: m.value for m in at.metric}
-        assert values["USD 10,000 became"] == f"{final:,.0f}"
-        assert values["CAGR"] == f"{cagr:.2%}"
+        cards = [e.proto.body for e in at.get("html") if 'class="kpi-v"' in e.proto.body]
+        shown = [re.sub(r"<[^>]+>", "", c.split('class="kpi-v">')[1].split("</div>")[0]).strip() for c in cards]
+        assert shown[0] == f"{final:,.0f}"            # "USD 10,000 became"
+        assert shown[1] == f"{cagr:.2%}"              # "Growth per year" (CAGR)

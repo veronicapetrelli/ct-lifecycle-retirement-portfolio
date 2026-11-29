@@ -31,13 +31,15 @@ The S&P 500 Total Return index (^SP500TR) is the market for alpha and beta. Risk
 
 ## The app
 
-The sidebar lets you change a meaningful assumption and recomputes performance and the benchmark comparison:
+The app lets a prospective investor change a meaningful assumption and immediately see the resulting performance and the comparison with the benchmark:
 
-* **Investor age in July 2006** (25 to 45, step 5): each age walks a different 20-year stretch of the same glide path. The benchmark is the Vanguard target-date fund closest to retirement at 65: 25 VTIVX, 30 VFORX, 35 VTTHX, 40 VTHRX, 45 VTTVX. If a fund does not cover the full period, all series use the common sample and the app says so.
-* **Transaction cost** (0 to 20 bps, default 5).
-* Buttons restore the two official cases (age 25 and age 45, 5 bps).
+* **Investor's age in July 2006** (25 to 45, step 5): each age walks a different 20-year stretch of the same glide path. The benchmark is the Vanguard target-date fund closest to retirement at 65: 25 VTIVX, 30 VFORX, 35 VTTHX, 40 VTHRX, 45 VTTVX. If a fund does not cover the full period, all series use the common sample and the app says so.
+* **Trading cost at each yearly rebalancing** (0 to 15 bps, default 5).
+* Two buttons restore the prospectus cases (age 25 and age 45, 5 bps).
 
-Data are downloaded live (Yahoo Finance and FRED) and cached for 12 hours. If the live call fails (Yahoo often rate-limits cloud servers), the app falls back to the versioned snapshot in `data/` and shows a banner with the snapshot date. The snapshot is written by the notebook; it is never the notebook's data source.
+The page opens with a short description of the strategy, the scenario controls, five headline figures (final value of USD 10,000, growth per year, volatility, worst fall, Sharpe ratio) with the difference from the benchmark fund, and a plain-language summary. Tabs then show performance (growth of the investment, calendar-year returns), how the portfolio invests (building blocks, glide path, rebalancing and costs), risk (drawdowns with zoom, crisis returns, rolling beta), all performance measures with explanations and CSV downloads, and the method and data.
+
+Data are downloaded live (Yahoo Finance and FRED) and cached for 12 hours. If the live call fails (Yahoo often rate-limits cloud servers), the app falls back to the versioned snapshot in `data/` and shows a notice with the snapshot date. The snapshot is written by the notebook; it is never the notebook's data source.
 
 ## Run locally
 
@@ -49,7 +51,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Tests (unit tests on synthetic data, plus notebook-module-app parity on the snapshot):
+Tests (unit tests on synthetic data, notebook-module-app parity on the snapshot, and app tests for every scenario):
 
 ```bash
 pip install pytest quantstats statsmodels
@@ -65,10 +67,10 @@ Open `notebook/Lifecycle_Portfolio_Backtest.ipynb` in Google Colab and choose *R
 | File | Content |
 |---|---|
 | `strategy.py` | Pure functions: data download and audit, target weights, backtest engine, metrics, pipeline |
-| `app.py` | Streamlit interface and charts only |
+| `app.py` | Streamlit interface and charts only (all numbers come from `strategy.py`) |
 | `notebook/` | Self-contained Colab notebook with a synchronized copy of `strategy.py` |
 | `data/` | Versioned snapshot for the app's fallback and the notebook's reference results |
-| `tests/` | Weights, calendar, drift, rebalancing, turnover, costs, look-ahead, metric formulas, QuantStats agreement, parity |
+| `tests/` | Weights, calendar, drift, rebalancing, turnover, costs, look-ahead, metric formulas, QuantStats agreement, parity, app scenarios and controls |
 | `requirements.txt` | Dependencies for Streamlit Community Cloud |
 
 ## Methodology notes
