@@ -2,7 +2,7 @@
 
 1. The notebook's strategy cells are verbatim copies of strategy.py.
 2. With default parameters, strategy.py on the versioned snapshot reproduces the
-   notebook's numbers (data/reference_results.json is the notebook's results.json).
+   notebook's numbers (data/reference_results.json holds the notebook's headline metrics).
 3. The app runs on the snapshot and shows the same numbers."""
 import json
 import os

@@ -71,7 +71,7 @@ The notebook in this repository is the submitted version, saved with the outputs
 | `strategy.py` | Pure functions: data download and audit, target weights, backtest engine, metrics, pipeline |
 | `app.py` | Streamlit interface and charts only (all numbers come from `strategy.py`) |
 | `notebook/` | Self-contained Colab notebook with a synchronized copy of `strategy.py` |
-| `data/` | Versioned snapshot for the app's fallback and the notebook's reference results |
+| `data/` | Versioned snapshot for the app's fallback and the notebook's headline metrics used by the tests |
 | `tests/` | Weights, calendar, drift, rebalancing, turnover, costs, look-ahead, metric formulas, QuantStats agreement, parity, app scenarios and controls |
 | `requirements.txt` | Dependencies for Streamlit Community Cloud |
 
