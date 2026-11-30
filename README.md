@@ -60,7 +60,9 @@ pytest -q
 
 ## Run the notebook
 
-Open `notebook/Lifecycle_Portfolio_Backtest.ipynb` in Google Colab and choose *Runtime > Run all*. It installs `quantstats` (used only as a check), downloads all data through the APIs, runs both backtests, the checks and the robustness appendix, and writes `results_bundle/` (figures, tables, `results.json` and the app snapshot).
+Open `notebook/Lifecycle_Portfolio_Backtest.ipynb` in Google Colab and choose *Runtime > Run all*. It installs `quantstats==0.0.86` (used only as a check), downloads all data through the APIs, runs both backtests, the checks and the robustness appendix, and writes `results_bundle/` (figures, tables, `results.json` and the app snapshot).
+
+The notebook in this repository is the submitted version, saved with the outputs of the Colab run that produced the prospectus (data to October 2026); only the student numbers are left out. It was tested with yfinance 0.2.66 (the Colab default) and 1.8.0.
 
 ## Repository structure
 
@@ -83,6 +85,6 @@ Open `notebook/Lifecycle_Portfolio_Backtest.ipynb` in Google Colab and choose *R
 
 ## AI disclosure
 
-Claude (Anthropic) was used as a coding assistant for the data pipeline, engine, metrics, tests, app and documentation. All outputs were checked by the group: hand-written formulas, QuantStats agreement, an independent units-based recomputation, published Vanguard returns, a look-ahead test, unit and parity tests, and a full Colab run. The group takes responsibility for the code and the conclusions.
+Generative AI (Claude, by Anthropic) was used to support the coding of the backtest and the interactive application, and the drafting and editing of the prospectus. All code, figures, sources and assumptions were verified by the group, including an independent recomputation of the results. The group takes full responsibility for the analysis and conclusions.
 
 *Historical simulation for a course project. Not investment advice.*
