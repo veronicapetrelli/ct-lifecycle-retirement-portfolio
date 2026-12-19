@@ -22,20 +22,20 @@ INVESTMENT_DATE = "2006-06-30"     # initial investment; wealth index = 1 here
 FIRST_RETURN_MONTH = "2006-07-31"
 LAST_RETURN_MONTH = "2026-10-31"
 
-# Portfolio universe (frozen group decision 3).
+# Portfolio universe.
 GROWTH_WEIGHTS = {"VTI": 0.55, "EFA": 0.31, "EEM": 0.10, "VNQ": 0.04}
 DEFENSIVE_WEIGHTS = {"AGG": 0.75, "TIP": 0.25}
 GOLD_TICKER = "GLD"
 GOLD_WEIGHT = 0.05
 ASSETS = list(GROWTH_WEIGHTS) + list(DEFENSIVE_WEIGHTS) + [GOLD_TICKER]
 
-# Glide path: growth share of the 95% outside gold, by age (frozen decision 2).
+# Glide path: growth share of the 95% outside gold, by age.
 GLIDE_PATH = {25: 0.95, 30: 0.90, 35: 0.85, 40: 0.75, 45: 0.65,
               50: 0.55, 55: 0.45, 60: 0.35, 65: 0.30}
 MIN_AGE, MAX_AGE = 25, 65
 REBALANCE_MONTH = 6                # end of June; new target applies from July
 
-# Benchmarks (frozen decision 4) and the app mapping by start age in 2006.
+# Benchmarks and the app mapping by start age in 2006.
 MARKET_TICKER = "^SP500TR"
 TDF_BY_START_AGE = {25: "VTIVX", 30: "VFORX", 35: "VTTHX", 40: "VTHRX", 45: "VTTVX"}
 TDF_NAMES = {"VTIVX": "Vanguard Target Retirement 2045",
@@ -46,7 +46,7 @@ TDF_NAMES = {"VTIVX": "Vanguard Target Retirement 2045",
 OFFICIAL_CASES = {"Backtest 1": 25, "Backtest 2": 45}
 ALL_TICKERS = ASSETS + list(TDF_BY_START_AGE.values()) + [MARKET_TICKER]
 
-# Costs and conventions (frozen decisions 6-7).
+# Costs and conventions.
 COST_BPS = 5.0                     # bps of one-way turnover at each rebalancing
 ROLLING_WINDOW = 36                # months, rolling beta
 INITIAL_INVESTMENT_USD = 10_000    # illustrative only
@@ -203,7 +203,7 @@ def stepped_growth_share(age):
 def make_glide(kind="stepped", start_age=25, end_age=None, constant=None):
     """Return a function age -> growth share.
 
-    kind='stepped' : frozen group path (base case).
+    kind='stepped' : the strategy's own path (base case).
     kind='linear'  : straight line between the stepped values at start_age and end_age.
     kind='static'  : constant growth share (constructed benchmark)."""
     if kind == "stepped":
