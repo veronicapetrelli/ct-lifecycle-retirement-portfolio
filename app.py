@@ -134,7 +134,7 @@ table.mgp tr.mgp-age td {{ opacity: .65; font-size: .76rem; }}
 """)
 
 
-# ============================================================================ data (same logic as app.py)
+# ============================================================================ data
 @st.cache_data(ttl=12 * 3600, show_spinner="Downloading prices (Yahoo Finance) and T-bill rates (FRED)...")
 def load_live():
     prices, _ = S.download_prices()
@@ -148,10 +148,15 @@ def load_snapshot():
 
 
 def load_panel():
-    """Live API first; versioned snapshot only if the live call fails or is incomplete."""
+    """Versioned snapshot by default: the sample is fixed (July 2006 to October 2026), so it opens at once.
+
+    APP_DATA_SOURCE=live downloads the same sample again from Yahoo Finance and FRED; if that fails or is
+    incomplete, the app uses the snapshot and says so.
+    """
+    if os.environ.get("APP_DATA_SOURCE") != "live":
+        prices, tb3ms, meta = load_snapshot()
+        return S.build_return_panel(prices, tb3ms), "snapshot", meta
     try:
-        if os.environ.get("APP_DATA_SOURCE") == "snapshot":     # used by the parity tests only
-            raise RuntimeError("snapshot requested")
         prices, tb3ms = load_live()
         panel = S.build_return_panel(prices, tb3ms)
         if len(panel) != 244 or panel[OFFICIAL_SERIES].isna().any().any():
@@ -473,9 +478,13 @@ if source == "live":
             'refreshed every 12 hours. Sample: July 2006 to October 2026.</div>')
 else:
     snap_day = pd.Timestamp(meta["created_utc"][:10]).strftime("%d %b %Y")
-    st.info(f"Showing the **saved data snapshot of {snap_day}** (July 2006 to October 2026), the same data used for "
-            f"the prospectus. The live download from Yahoo Finance was not available just now; results are "
-            f"unaffected.", icon=":material/database:")
+    if "reason" in meta:                                        # live data requested but not available
+        st.info(f"Showing the **saved data snapshot of {snap_day}** (July 2006 to October 2026), the same data used "
+                f"for the prospectus. The live download (Yahoo Finance, FRED) was not available just now; results are "
+                f"unaffected.", icon=":material/database:")
+    else:
+        st.html(f'<div class="notice">Yahoo Finance and FRED data, saved on {snap_day}. '
+                f'Sample: July 2006 to October 2026.</div>')
 
 with st.expander("New here? How to use this app", icon=":material/help:"):
     st.markdown(
@@ -914,8 +923,10 @@ with t_method:
         data_txt = "Live download (Yahoo Finance, FRED), cached for 12 hours."
     else:
         data_txt = (f"Versioned snapshot created {meta['created_utc']} ({meta['first_month']} to "
-                    f"{meta['last_month']}).<br><span class=\"mnote\">Reason the live download was not used: "
-                    f"{meta['reason']}</span>")
+                    f"{meta['last_month']}). Source: {meta['source']}.")
+        if "reason" in meta:
+            data_txt += (f"<br><span class=\"mnote\">Reason the live download was not used: "
+                         f"{meta['reason']}</span>")
     repo = (f'<a href="{REPO_URL}" target="_blank">{REPO_URL}</a>' if REPO_URL.startswith("http") else REPO_URL)
     st.html(f"""
 <div class="mgrid mfoot">

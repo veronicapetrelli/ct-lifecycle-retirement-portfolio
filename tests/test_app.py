@@ -49,7 +49,7 @@ def _patch_apptest_button_group():
 def app():
     AppTest = pytest.importorskip("streamlit.testing.v1").AppTest
     _patch_apptest_button_group()
-    os.environ["APP_DATA_SOURCE"] = "snapshot"
+    os.environ.pop("APP_DATA_SOURCE", None)          # default source: the versioned snapshot
     at = AppTest.from_file(os.path.join(REPO, "app.py"), default_timeout=180)
     at.run()
     assert not at.exception

@@ -64,7 +64,9 @@ def test_default_outputs_match_notebook():
 @pytest.mark.skipif(not HAS_SNAPSHOT, reason="snapshot or reference results not available")
 def test_app_default_view_matches_notebook():
     AppTest = pytest.importorskip("streamlit.testing.v1").AppTest
-    os.environ["APP_DATA_SOURCE"] = "snapshot"
+    from test_app import _patch_apptest_button_group      # same harness shim, so this file also runs alone
+    _patch_apptest_button_group()
+    os.environ.pop("APP_DATA_SOURCE", None)          # default source: the versioned snapshot
     ref = json.load(open(REF))
     at = AppTest.from_file(os.path.join(REPO, "app.py"), default_timeout=120)
     at.run()
